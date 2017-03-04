@@ -24,5 +24,5 @@ Especificación técnica: Herramientas que necesitamos para poder cumplir ese re
 
 Especificación técnica... Por ejemplo un formulario HTML
 
-
+ESQUEMAS DE AUTENTICACION
 
