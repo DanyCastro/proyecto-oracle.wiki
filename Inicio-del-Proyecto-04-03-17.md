@@ -5,7 +5,7 @@ Metodologia Agiles: Scrum
 
  
 TÍTULOS de la pagina
-# MAS GRAND 
+# MAS GRANDE 
 ## MEDIO 
 ### Mas pequeño 
 
